@@ -10,7 +10,7 @@ In the Fortran 2003 interface documented here each of the italicized phrases abo
 
 # Table of contents
 
-[Overview](https://github.com/RobertPincus/rte-rrtmgp/wiki/Overview)
+[Workflow](https://github.com/RobertPincus/rte-rrtmgp/wiki/Workflow)
 
 [Conventions](https://github.com/RobertPincus/rte-rrtmgp/wiki/Conventions)
 
