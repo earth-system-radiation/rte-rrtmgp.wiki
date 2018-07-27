@@ -4,6 +4,7 @@ RTE+RRTMGP aspires to follow a set of coding conventions that may be useful in l
 * Real variables are defined with working precision `wp` set in [`rte/mo_rte_kind.F90`](https://github.com/RobertPincus/rte-rrtmgp/blob/master/rte/mo_rte_kind.F90)
 * Most procedures in RTE+RRTMGP are functions which return a string. A non-empty string indicates an error of some kind. 
 * RTE and RRTMGP operate on multiple columns (profiles) at once. Problems are dimensioned by column, layer, and spectral quadrature point. 
+* RTE and RRTMGP are agnostic to vertical ordering
 * Many classes use 
     * `init()` routines to specify e.g. the spectral discretization
     * `load()` routines to provide data (e.g. lookup tables) needed to do a calculation 
