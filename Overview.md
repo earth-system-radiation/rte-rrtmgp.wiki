@@ -2,7 +2,7 @@
 
 **RTE** computes radiative _fluxes_ given values of _optical properties_, _source functions_, and boundary conditions.
 
-**RRTMGP** computes the _optical properties_ and _source functions_ of the gaseous atmosphere given the distribution of temperature, pressure, and _gas concentrations_ within the atmosphere. 
+**RRTMGP** computes the _optical properties_ and _source functions_ of the gaseous atmosphere given the distribution of temperature, pressure, and [_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
 
 **RTE+RRTMGP** is a collaboration between the University of Colorado and Atmospheric and Environmental Research, Inc. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or open an issue on this Github site. 
 
@@ -24,4 +24,4 @@ An all-sky calculation is a small variant
 5. compute the optical properties of clouds and add these to the optical properties
 6. compute radiative fluxes
 
-Users much provide methods for computing the optical properties of clouds and gases. 
+Users must provide methods for computing the optical properties of clouds and gases. 
