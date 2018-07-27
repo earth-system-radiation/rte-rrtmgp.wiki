@@ -1,0 +1,41 @@
+The `rte_lw()` and `rte_sw()` routines in the RTE library compute radiative transfer on a user-specified problem. Both routines allow for an upper boundary condition for spectrally-resolved diffuse radiation. 
+
+```fortran
+  function rte_lw(optical_props, top_at_1, &
+                  sources, sfc_emis,       &
+                  fluxes,                  &
+                  inc_flux, n_gauss_angles) result(error_msg)
+    class(ty_optical_props_arry), intent(in   ) :: optical_props  ! Set of optical property values
+    logical,                      intent(in   ) :: top_at_1       ! Is the top of the domain at index 1?
+                                                                  ! (if not, ordering is bottom-to-top)
+    type(ty_source_func_lw),      intent(in   ) :: sources
+    real(wp), dimension(:,:),     intent(in   ) :: sfc_emis    ! emissivity at surface [] (nband, ncol)
+    class(ty_fluxes),             intent(inout) :: fluxes      !  Class reducing spectrally-detailed results to user-specified quantities.
+    real(wp), dimension(:,:),   &
+                target, optional, intent(in   ) :: inc_flux    ! incident flux at domain top [W/m2] (ncol, ngpts)
+    integer,            optional, intent(in   ) :: n_gauss_angles ! Number of angles used in Gaussian quadrature
+                                                                  ! (no-scattering solution)
+    character(len=128)                          :: error_msg   ! If empty, calculation was successful
+
+```
+
+If optical properties are specified as variables of type `ty_optical_props_1scl` (meaning extinction optical depth alone) in the longwave, radiative transfer is computed accounting for only emission and absorption. If optical properties are specified as variables of type `ty_optical_props_2str` (optical depth, single-scattering albedo, and asymmetry parameter) radiative transfer is computed using two-stream and adding methods.  
+
+```fortran
+  function rte_sw(atmos, top_at_1,                 &
+                  mu0, inc_flux,                   &
+                  sfc_alb_dir, sfc_alb_dif,        &
+                  fluxes, inc_flux_dif) result(error_msg)
+    class(ty_optical_props_arry), intent(in   ) :: atmos           ! Optical property values
+    logical,                      intent(in   ) :: top_at_1        ! Is the top of the domain at index 1?
+                                                                   ! (if not, ordering is bottom-to-top)
+    real(wp), dimension(:),       intent(in   ) :: mu0             ! cosine of solar zenith angle (ncol)
+    real(wp), dimension(:,:),     intent(in   ) :: inc_flux,    &  ! incident flux at top of domain [W/m2] (ncol, ngpt)
+                                                   sfc_alb_dir, &  ! surface albedo for direct and
+                                                   sfc_alb_dif     ! diffuse radiation (nband, ncol)
+    class(ty_fluxes),             intent(inout) :: fluxes          ! Class describing output calculations
+    real(wp), dimension(:,:), optional, &
+                                  intent(in   ) :: inc_flux_dif    ! incident diffuse flux at top of domain [W/m2] (ncol, ngpt)
+    character(len=128)                          :: error_msg       ! If empty, calculation was successful
+
+```
