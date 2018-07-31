@@ -12,5 +12,6 @@ RTE+RRTMGP aspires to follow a set of coding conventions that may be useful in l
     * `finalize()` routines to reset variables to an un-initialized state 
 * Some classes have `get_ncol()` and `get_nlay()` methods to report the problem size
 * Some classes have `get_subset()` methods to extract values along the column dimension
+* Units are MKS
  
 Most user-facing procedures are documented in this Wiki. Curious users can also inspect the public names in each class definition or see which routines are declared as `public` in individual modules. 
