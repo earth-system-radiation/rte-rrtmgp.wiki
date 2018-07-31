@@ -8,6 +8,12 @@
 
 In the Fortran 2003 interface documented here each of the italicized phrases above corresponds to a class which bundles some combination of code and data.
 
+### Spectral discretization 
+
+The spectral properties of the atmosphere and the source functions depend on electromagnetic wavelength (or frequency or wavenumber). RTE treats this spectral dependence by dividing the spectrum into one or more _bands_, each of which represents a continuous set of wavelengths/frequencies. Bands may be further sub-divided into _g-points_ (the language is borrowed from _k_-distributions). Each _g_-point is treated as a independent psudo-monchromatic calculation but there is no inherent mapping between _g_-points and wavelengths; the sum over _g_-points is the band-average value. 
+
+The bands defined by RRTMGP cover the full spectrum of radiation emitted by the Sun and Earth: these are _broadband_ calculations. In RRTMGP the bands are continuous so that the ending wavelength of one band is the starting wavelength of the next.  
+
 # Table of contents
 
 [Workflow](https://github.com/RobertPincus/rte-rrtmgp/wiki/Workflow)
