@@ -6,7 +6,7 @@ given values of [_optical properties_](https://github.com/RobertPincus/rte-rrtmg
 [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions), 
 and boundary conditions.
 
-**RRTMGP** computes the 
+**RRTMGP** [computes](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics) the 
 [_optical properties_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties) and 
 [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) of the gaseous atmosphere given the distribution of temperature, pressure, and 
 [_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
@@ -35,6 +35,6 @@ RTE (Radiative Transfer for Energetics)
 
 RRTMGP (RRTM for GCM Applications - Parallel) 
 * [Gas concentrations](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) 
-* Gas optics 
+* [Gas optics](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics) 
 
 Migrating from RRTMG
