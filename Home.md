@@ -1,8 +1,15 @@
 **RTE+RRTMGP** is a set of codes for computing radiative fluxes in planetary atmospheres. 
 
-**RTE** [computes](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-Solvers) radiative _fluxes_ given values of [_optical properties_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties), [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions), and boundary conditions.
+**RTE** [computes](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-Solvers) 
+radiative [_fluxes_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-fluxes) 
+given values of [_optical properties_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties),
+[_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions), 
+and boundary conditions.
 
-**RRTMGP** computes the [_optical properties_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties) and [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) of the gaseous atmosphere given the distribution of temperature, pressure, and [_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
+**RRTMGP** computes the 
+[_optical properties_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties) and 
+[_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) of the gaseous atmosphere given the distribution of temperature, pressure, and 
+[_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
 
 **RTE+RRTMGP** is a collaboration between the University of Colorado and Atmospheric and Environmental Research, Inc. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or open an issue on this Github site. 
 
@@ -23,7 +30,8 @@ The bands defined by RRTMGP cover the full spectrum of radiation emitted by the 
 RTE (Radiative Transfer for Energetics) 
 * [Solvers](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-Solvers)
 * [Optical properties](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-optical-properties)
-* [Source functions](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) 
+* [Source functions](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions)
+* [Fluxes](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-fluxes) 
 
 RRTMGP (RRTM for GCM Applications - Parallel) 
 * [Gas concentrations](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) 
