@@ -1,1 +1,2 @@
-test
+For users familiar with RRTMG:
+* **Band ordering in RRTMGP_SW** - The band ordering in the SW has changed, so users should be careful when revising RRTMG inputs like surface albedo for use in RRTMGP. The band ordering in RRTMG_SW began where the bands in RRTMG_LW ended, with the near-infrared bands first and the ultraviolet bands last. The one remaining band, which covered the infrared region (820-2600 cm-1), was placed after the UV bands. This idiosyncratic ordering has not been used in RRTMGP_SW. Instead, the bands are ordered in wavenumber, with the infrared band occurring first. Please consider this reordering when providing external input (surface albedo, aerosol and cloud optical properties) to the SW code. 
