@@ -11,7 +11,7 @@ and boundary conditions.
 [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) of the gaseous atmosphere given the distribution of temperature, pressure, and 
 [_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
 
-**RTE+RRTMGP** is a collaboration between the University of Colorado and Atmospheric and Environmental Research, Inc. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or open an issue on this Github site. 
+**RTE+RRTMGP** is a collaboration between the University of Colorado and Atmospheric and Environmental Research, Inc. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or [open an issue](https://github.com/RobertPincus/rte-rrtmgp/issues) on this Github site. 
 
 In the Fortran 2003 interface documented here each of the italicized phrases above corresponds to a class which bundles some combination of code and data.
 
@@ -36,5 +36,6 @@ RTE (Radiative Transfer for Energetics)
 RRTMGP (RRTM for GCM Applications - Parallel) 
 * [Gas concentrations](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) 
 * [Gas optics](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics) 
+* [Current status](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP-status-and-validation)
 
-Migrating from RRTMG
+[Migrating from RRTMG](https://github.com/RobertPincus/rte-rrtmgp/wiki/Migrating-from-RRTMG)
