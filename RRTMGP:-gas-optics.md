@@ -64,4 +64,4 @@ The interface for shortwave/stellar-source problems is
 ```
 Both routines are called as `err_msg = go%gas_optics(...)`
 
-The data provided to the gas optics class is defined for a range of temperatures and pressures, the limits of which can be determined via calls to real-valued functions `go%get_press_ref_min()`, `go%get_press_ref_max()`, `go%get_temp_ref_min()`, and `go%get_temp_ref_max()`. RRTMGP will not extrapolate; if the temperatures or pressures outside this range are provided as inputs to `gas_optics()` the calculation will fail and report an error. 
+The data provided to the gas optics class is defined for a range of temperatures and pressures, the limits of which can be determined via calls to real-valued functions `go%get_press_min()`, `go%get_press_max()`, `go%get_temp_min()`, and `go%get_temp_max()`. RRTMGP will not extrapolate; if the temperatures or pressures outside this range are provided as inputs to `gas_optics()` the calculation will fail and report an error. 
