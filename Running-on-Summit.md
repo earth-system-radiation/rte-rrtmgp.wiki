@@ -86,7 +86,7 @@ make -j8
 
 On Summit, it's is strongly discouraged to run things directly on the login nodes because this is a shared resource people are using to compile and process their codes and data. If you're on the login node, everything you do will run on the login node, and `jsrun` will not run correctly. If you're in an interactive job, everything you do runs on the batch node you've been placed on unless you run it inside `jsrun`. Therefore, we need to run the rfmip executables inside `jsrun`.
 
-The following script will setup the environment, run the model, and compare against baseline. You should change RRTMGP_HOME, RRTMGP_RUN, and CONDA_ENV to match your environment.
+The following script will setup the environment, run the model, and compare against baseline. You should change `RRTMGP_HOME`, `RRTMGP_RUN`, and `CONDA_ENV` to match your environment.
 
 ## run_and_verify_pgi.sh
 ```
