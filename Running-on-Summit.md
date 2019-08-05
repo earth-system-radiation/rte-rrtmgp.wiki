@@ -120,8 +120,8 @@ cp $RRTMGP_HOME/rrtmgp/data/*.nc .
 cp $RRTMGP_HOME/examples/rfmip-clear-sky/compare-to-reference.py .
 ln -sf $RRTMGP_HOME/examples/rfmip-clear-sky/reference .
 
-jsrun -n 1 -c 1 -a 1 -g 1 ./rrtmgp_rfmip_lw 8 ./multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ./rrtmgp-data-lw-g256-2018-12-04.nc
-jsrun -n 1 -c 1 -a 1 -g 1 ./rrtmgp_rfmip_sw 8 ./multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ./rrtmgp-data-sw-g224-2018-12-04.nc
+jsrun -n 1 -c 1 -a 1 -g 1 ./rrtmgp_rfmip_lw 1800 ./multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ./rrtmgp-data-lw-g256-2018-12-04.nc
+jsrun -n 1 -c 1 -a 1 -g 1 ./rrtmgp_rfmip_sw 1800 ./multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ./rrtmgp-data-sw-g224-2018-12-04.nc
 
 python compare-to-reference.py
 ```
