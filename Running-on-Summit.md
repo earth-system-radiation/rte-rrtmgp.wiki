@@ -2,7 +2,7 @@
 
 On Summit, it's easiest to managed python with anaconda. First, you need to load python with anaconda via:
 ```
-module load python/2.7.15-anaconda2-5.3.0
+python/3.7.0-anaconda3-5.3.0
 ```
 If you don't know whether you've installed an anaconda environment before or you've forgotten what you named it, type:
 ```
@@ -10,7 +10,7 @@ ls ~/.conda/envs
 ```
 and the will all be listed there. If you don't see anything there, they you need to create an anaconda environment with:
 ```
-conda create -n yourenvname python=2.7 anaconda
+conda create -n yourenvname python=3.7 anaconda
 ```
 Once you've installed your conda environment, you need to activate it with:
 ```
@@ -41,10 +41,9 @@ module load DefApps pgi cuda netcdf netcdf-fortran
 unset RTE_KERNELS
 
 cd $RRTMGP_HOME/build
-cat > Makefile.conf << EOF
-export FC = mpif90
-export FCFLAGS = -O1
-EOF
+rm -f Makefile.conf
+export FC=mpif90
+export FCFLAGS=-O1
 make clean
 make -j8
 
@@ -69,10 +68,9 @@ module load DefApps pgi cuda netcdf netcdf-fortran
 export RTE_KERNELS=openacc
 
 cd $RRTMGP_HOME/build
-cat > Makefile.conf << EOF
-export FC = mpif90
-export FCFLAGS = -O0 -g -ta=nvidia,cc70,ptxinfo -Minfo=accel
-EOF
+rm -f Makefile.conf
+export FC=mpif90
+export FCFLAGS="-O0 -g -ta=nvidia,cc70,ptxinfo -Minfo=accel"
 make clean
 make -j8
 
@@ -106,7 +104,7 @@ source /sw/summit/lmod/7.7.10/rhel7.3_gnu4.8.5/lmod/lmod/init/bash
 module purge
 module load DefApps pgi cuda netcdf netcdf-fortran
 
-module load python/2.7.15-anaconda2-5.3.0
+module load python/3.7.0-anaconda3-5.3.0
 source activate $CONDA_ENV
 
 mkdir -p $RRTMGP_RUN
