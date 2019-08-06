@@ -66,6 +66,8 @@ Invoke the Python virtual environment and download the files needed for the test
 
 ## Running the test cases 
 
+`cd $RRTMGP_DIR/../examples/rfmip-clear-sky`
+
 ### CPU
 
 Run both long wave and shortwave examples on the CPU with a fixed problem size: 
