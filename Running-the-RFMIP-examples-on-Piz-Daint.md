@@ -23,10 +23,10 @@ Set the Fortran compiler with
 `export FC=ftn`
 
 For building the CPU version you can try debugging compiler flags: 
-`export FCFLAGS="-g -Minfo -Mbounds -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03"`
+```export FCFLAGS="-g -Minfo -Mbounds -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03"```
 
 For the GPU version -Mbounds doesn't work: 
-`export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"`
+```export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"```
 
 ## Build 
 ```
