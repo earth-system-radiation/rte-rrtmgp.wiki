@@ -76,8 +76,8 @@ To run on the GPU you'll need to request a node:
 
 The GPUs are better suited to large problem sizes: 
 ```
-./rrtmgp_rfmip_lw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-lw-g256-2018-12-04.nc
-./rrtmgp_rfmip_sw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-sw-g224-2018-12-04.nc
+srun ./rrtmgp_rfmip_lw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-lw-g256-2018-12-04.nc
+srun ./rrtmgp_rfmip_sw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-sw-g224-2018-12-04.nc
 ```
 
 ## Comparison
