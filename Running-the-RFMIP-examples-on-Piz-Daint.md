@@ -1,9 +1,11 @@
 # Directories, etc. 
 
-Set the environment variable `RRTMGP_DIR` to point to your local installation, i.e. 
+Set the environment variable `RRTMGP_DIR` to point to your local installation and specify that we'll use the OpenACC kernels (regardless of whether they run on the GPU or the CPU)
 
-`export RRTMGP_DIR=$SCRATCH/rte-rrtmgp/build
-`
+```
+export RRTMGP_DIR=$SCRATCH/rte-rrtmgp/build
+export RTE_KERNELS=openacc
+```
 
 # Building the code
 ## Modules, compilers etc.
