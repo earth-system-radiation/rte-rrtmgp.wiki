@@ -9,15 +9,13 @@ Set the environment variable `RRTMGP_DIR` to point to your local installation, i
 ## Modules, compilers etc.
 For both CPU and GPU we'll use current PGI compilers and netcdf libraries: 
 
-`module swap PrgEnv-cray PrgEnv-pgi`
-
-`module swap pgi pgi/19.4.0`
-
-`module load cray-netcdf/4.6.3.0 cray-hdf5/1.10.5.0`
-
-`module load craype-accel-nvidia60`
-
-`module unload cray-libsci_acc`
+```
+module swap PrgEnv-cray PrgEnv-pgi
+module swap pgi pgi/19.4.0
+module load cray-netcdf/4.6.3.0 cray-hdf5/1.10.5.0
+module load craype-accel-nvidia60
+module unload cray-libsci_acc`
+```
  
 Set the Fortran compiler with
 `export FC=ftn`
@@ -29,13 +27,12 @@ For the GPU version -Mbounds doesn't work:
 `export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"`
 
 ## Build 
-`cd $RRTMGP_DIR`
-
-`make clean; make -j 4`
-
-`cd $RRTMGP_DIR/../examples/rfmip-clear-sky`
-
-`make -j 2`
+```
+cd $RRTMGP_DIR
+make clean; make -j 4
+cd $RRTMGP_DIR/../examples/rfmip-clear-sky
+make -j 2
+```
 
 # Running the test cases, checking the results 
 ## Setting up a Python virtual environment (first time only)
@@ -45,25 +42,20 @@ Before you run the test cases you'll need a Python virtual environment. If you h
 `cd $RRTMGP_DIR/../examples/rfmip-clear-sky`
 
 and create the environment: 
-
-`module load cray-python/3.6.5.3`
-
-`python3.6 -m venv   --system-site-packages venv-3.6`
-
-`source venv-3.6/bin/activate`
-
-`pip install --upgrade pip`
-
-`pip install netCDF4`
-
-`pip install xarray`
+```
+module load cray-python/3.6.5.3
+python3.6 -m venv   --system-site-packages venv-3.6
+source venv-3.6/bin/activate
+pip install --upgrade pip
+pip install netCDF4
+pip install xarray
+```
 
 Invoke the Python virtual environment and download the files needed for the test case: 
-
-`source venv-3.6/bin/activate`
-
-`python stage_files.py`
-
+```
+source venv-3.6/bin/activate
+python stage_files.py
+```
 ## Running the test cases 
 
 `cd $RRTMGP_DIR/../examples/rfmip-clear-sky`
@@ -81,10 +73,10 @@ To run on the GPU you'll need to request a node:
 `salloc -N 1 -C gpu --account=XXX`
 
 The GPUs are better suited to large problem sizes: 
-
-`./rrtmgp_rfmip_lw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-lw-g256-2018-12-04.nc`
-
-`./rrtmgp_rfmip_sw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-sw-g224-2018-12-04.nc`
+```
+./rrtmgp_rfmip_lw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-lw-g256-2018-12-04.nc
+./rrtmgp_rfmip_sw 1800 multiple_input4MIPs_radiation_RFMIP_UColorado-RFMIP-1-2_none.nc ../../rrtmgp/data/rrtmgp-data-sw-g224-2018-12-04.nc
+```
 
 ## Comparison
 
