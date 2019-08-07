@@ -12,11 +12,13 @@ export RTE_KERNELS=openacc
 For both CPU and GPU we'll use current PGI compilers and netcdf libraries: 
 
 ```
-module swap PrgEnv-cray PrgEnv-pgi
+module load cdt/19.06
 module swap pgi pgi/19.4.0
-module load cray-netcdf/4.6.3.0 cray-hdf5/1.10.5.0
+module swap PrgEnv-cray PrgEnv-pgi
+module load cray-netcdf cray-hdf5
 module load craype-accel-nvidia60
-module unload cray-libsci_acc`
+module unload cray-libsci_acc
+export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
 ```
  
 Set the Fortran compiler with
