@@ -13,7 +13,6 @@ For both CPU and GPU we'll use current PGI compilers and netcdf libraries:
 
 ```
 module load cdt/19.06
-module swap pgi pgi/19.4.0
 module swap PrgEnv-cray PrgEnv-pgi
 module load cray-netcdf cray-hdf5
 module load craype-accel-nvidia60
