@@ -39,6 +39,9 @@ cd $RRTMGP_DIR/../examples/rfmip-clear-sky
 make -j 2
 ```
 
+With the current set of modules on daint the last step gives warnings: `/usr/bin/ld: skipping incompatible /lib/libgcc_s.so.1 when searching for libgcc_s.so.1`
+
+
 # Running the test cases, checking the results 
 ## Setting up a Python virtual environment (first time only)
 
