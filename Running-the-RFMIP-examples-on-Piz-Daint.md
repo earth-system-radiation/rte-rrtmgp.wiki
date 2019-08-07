@@ -24,7 +24,7 @@ For building the CPU version you can try debugging compiler flags:
 
 ```export FCFLAGS="-g -Minfo -Mbounds -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03"```
 
-For the GPU version -Mbounds doesn't work: 
+For the GPU version you'll need another module for compiler, and -Mbounds doesn't work: 
 
 ```
 module load craype-accel-nvidia60
