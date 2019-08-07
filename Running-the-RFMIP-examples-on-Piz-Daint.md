@@ -15,19 +15,21 @@ For both CPU and GPU we'll use current PGI compilers and netcdf libraries:
 module load cdt/19.06
 module swap PrgEnv-cray PrgEnv-pgi
 module load cray-netcdf cray-hdf5
-module load craype-accel-nvidia60
 module unload cray-libsci_acc
 export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
+export FC=ftn
 ```
- 
-Set the Fortran compiler with
-`export FC=ftn`
 
 For building the CPU version you can try debugging compiler flags: 
+
 ```export FCFLAGS="-g -Minfo -Mbounds -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03"```
 
 For the GPU version -Mbounds doesn't work: 
-```export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"```
+
+```
+module load craype-accel-nvidia60
+export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"
+```
 
 ## Build 
 ```
@@ -56,6 +58,7 @@ pip install xarray
 
 Invoke the Python virtual environment and download the files needed for the test case: 
 ```
+module load cray-python/3.6.5.3
 source venv-3.6/bin/activate
 python stage_files.py
 ```
