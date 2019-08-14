@@ -14,3 +14,8 @@
 * [RRTMGP: Gas optics](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics)
 * [RRTMGP: Status and validation](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP-status-and-validation)
 * [Migrating from RRTMG](https://github.com/RobertPincus/rte-rrtmgp/wiki/Migrating-from-RRTMG)
+
+# Platform-specific advice (building and running the RFMIP examples) 
+* [Using Piz Daint](https://github.com/RobertPincus/rte-rrtmgp/wiki/Running-the-RFMIP-examples-on-Piz-Daint)
+* [Using Summit](https://github.com/RobertPincus/rte-rrtmgp/wiki/Running-the-RFMIP-examples-on-Summit)
+
