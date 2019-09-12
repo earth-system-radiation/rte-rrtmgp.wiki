@@ -48,8 +48,6 @@ make clean
 make -j8
 
 cd $RRTMGP_HOME/examples/rfmip-clear-sky
-export NCHOME=$OLCF_NETCDF_ROOT
-export NFHOME=$OLCF_NETCDF_FORTRAN_ROOT
 export RRTMGP_DIR=$RRTMGP_HOME/build
 rm -f rrtmgp_rfmip_sw rrtmgp_rfmip_lw *.o *.mod *.optrpt
 make -j8
