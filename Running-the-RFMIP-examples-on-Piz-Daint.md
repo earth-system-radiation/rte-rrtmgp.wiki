@@ -22,13 +22,13 @@ export FC=ftn
 
 For building the CPU version you can try debugging compiler flags: 
 
-```export FCFLAGS="-g -Minfo -Mbounds -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03"```
+```export FCFLAGS="-g -Kieee -Minfo -Mstandard -Mallocatable=03 -Mbounds -Mchkptr -Mchkstk"```
 
-For the GPU version you'll need another module for compiler, and -Mbounds doesn't work: 
+For the GPU version you'll need another module for compiler and will want to skip debugging flags: 
 
 ```
 module load craype-accel-nvidia60
-export FCFLAGS="-g -Minfo          -Mchkptr -Mstandard -Kieee -Mchkstk -Mallocatable=03 -ta=tesla:cc60,cuda9.2"
+export FCFLAGS="-O -acc -g -Kieee -Minfo=accel -Mstandard -Mallocatable=03"
 ```
 
 ## Build 
