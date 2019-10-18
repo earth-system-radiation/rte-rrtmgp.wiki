@@ -34,6 +34,7 @@ For building the CPU version you can try debugging compiler flags:
 ```
 export FCFLAGS="-g -Kieee -Minfo -Mstandard -Mallocatable=03 -Mbounds -Mchkptr -Mchkstk"
 ```
+PGI 19.9 also supports function inlining, which improves the performance: ```FCFLAGS+=-Minline,reshape,maxsize:40```
 
 For the GPU version you'll need another module for compiler and will want to skip debugging flags: 
 
