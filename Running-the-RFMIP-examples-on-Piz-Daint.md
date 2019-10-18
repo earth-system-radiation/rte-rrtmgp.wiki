@@ -12,12 +12,21 @@ export RTE_KERNELS=openacc
 For both CPU and GPU we'll use current PGI compilers and netcdf libraries: 
 
 ```
-module load cdt/19.06
+# Workaround to get the correct PGI libraries
+export PATH=$CRAY_BINUTILS_BIN:$PATH
+
+module load cdt/19.08
 module swap PrgEnv-cray PrgEnv-pgi
 module load cray-netcdf cray-hdf5
 module unload cray-libsci_acc
 export LD_LIBRARY_PATH=$CRAY_LD_LIBRARY_PATH:$LD_LIBRARY_PATH
 export FC=ftn
+```
+
+You may also want to use the more recent PGI 19.9.0 compiler, which is installed only on the Haswell+P100 partition of the Piz Daint:
+```
+module load daint-gpu
+module swap pgi PGI/19.9.0
 ```
 
 For building the CPU version you can try debugging compiler flags: 
