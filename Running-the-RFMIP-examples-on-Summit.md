@@ -10,15 +10,11 @@ ls ~/.conda/envs
 ```
 and the will all be listed there. If you don't see anything there, they you need to create an anaconda environment with:
 ```
-conda create -n yourenvname python=3.7 anaconda
+conda create -n yourenvname python=3.7 netcdf4 xarray numpy dask
 ```
 Once you've installed your conda environment, you need to activate it with:
 ```
 source activate yourenvname
-```
-Now that you've activated your conda environment, you need to install a few modules:
-```
-conda install netcdf4 xarray numpy
 ```
 And now you're ready to go! Before you can run the tests, though, you'll need to stage in the files
 ```
