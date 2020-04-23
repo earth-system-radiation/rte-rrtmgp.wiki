@@ -4,18 +4,30 @@ The `rte_lw()` and `rte_sw()` routines in the RTE library compute radiative tran
   function rte_lw(optical_props, top_at_1, &
                   sources, sfc_emis,       &
                   fluxes,                  &
-                  inc_flux, n_gauss_angles) result(error_msg)
-    class(ty_optical_props_arry), intent(in   ) :: optical_props  ! Set of optical property values
-    logical,                      intent(in   ) :: top_at_1       ! Is the top of the domain at index 1?
-                                                                  ! (if not, ordering is bottom-to-top)
+                  inc_flux, n_gauss_angles, use_2stream, &
+                  lw_Ds, flux_up_Jac, flux_dn_Jac) result(error_msg)
+    class(ty_optical_props_arry), intent(in   ) :: optical_props     ! Array of ty_optical_props. This type is abstract
+                                                                     ! and needs to be made concrete, either as an array
+                                                                     ! (class ty_optical_props_arry) or in some user-defined way
+    logical,                      intent(in   ) :: top_at_1          ! Is the top of the domain at index 1?
+                                                                     ! (if not, ordering is bottom-to-top)
     type(ty_source_func_lw),      intent(in   ) :: sources
-    real(wp), dimension(:,:),     intent(in   ) :: sfc_emis    ! emissivity at surface [] (nband, ncol)
-    class(ty_fluxes),             intent(inout) :: fluxes      !  Class reducing spectrally-detailed results to user-specified quantities.
+    real(wp), dimension(:,:),     intent(in   ) :: sfc_emis       ! emissivity at surface [] (nband, ncol)
+    class(ty_fluxes),             intent(inout) :: fluxes         ! Array of ty_fluxes. Default computes broadband fluxes at all levels
+                                                                  ! if output arrays are defined. Can be extended per user desires.
     real(wp), dimension(:,:),   &
-                target, optional, intent(in   ) :: inc_flux    ! incident flux at domain top [W/m2] (ncol, ngpts)
+                target, optional, intent(in   ) :: inc_flux       ! incident flux at domain top [W/m2] (ncol, ngpts)
     integer,            optional, intent(in   ) :: n_gauss_angles ! Number of angles used in Gaussian quadrature
                                                                   ! (no-scattering solution)
-    character(len=128)                          :: error_msg   ! If empty, calculation was successful
+    logical,            optional, intent(in   ) :: use_2stream    ! When 2-stream parameters (tau/ssa/g) are provided, use 2-stream methods
+                                                                  ! Default is to use re-scaled longwave transport
+    real(wp), dimension(:,:),   &
+                      optional,   intent(in   ) :: lw_Ds          ! linear fit to column transmissivity (ncol,ngpt)
+    real(wp), dimension(:,:),   &
+                target, optional, intent(inout) :: flux_up_Jac    ! surface temperature flux  Jacobian [W/m2/K] (ncol, ngpts)
+    real(wp), dimension(:,:),   &
+                target, optional, intent(inout) :: flux_dn_Jac    ! surface temperature flux  Jacobian [W/m2/K] (ncol, ngpts)
+    character(len=128)                          :: error_msg      ! If empty, calculation was successful
 
 ```
 
