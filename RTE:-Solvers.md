@@ -31,7 +31,7 @@ The `rte_lw()` and `rte_sw()` routines in the RTE library compute radiative tran
 
 ```
 
-If optical properties are specified as variables of type `ty_optical_props_1scl` (meaning extinction optical depth alone) in the longwave, radiative transfer is computed accounting for only emission and absorption. If optical properties are specified as variables of type `ty_optical_props_2str` (optical depth, single-scattering albedo, and asymmetry parameter) the rescaling and refinement method of [https://doi.org/10.1175/JAS-D-18-0014.1](Tang et al. 2018) is used by default; two-stream and adding methods maybe be chosen by setting optional argument `use_2stream` to `.TRUE.` 
+If optical properties are specified as variables of type `ty_optical_props_1scl` (meaning extinction optical depth alone) in the longwave, radiative transfer is computed accounting for only emission and absorption. If optical properties are specified as variables of type `ty_optical_props_2str` (optical depth, single-scattering albedo, and asymmetry parameter) the rescaling and refinement method of [Tang et al. 2018](https://doi.org/10.1175/JAS-D-18-0014.1) is used by default; two-stream and adding methods maybe be chosen by setting optional argument `use_2stream` to `.TRUE.` 
 
 The sensitivity of broadband flux (W/m<sup>2</sup>-K) to changes in surface temperature is available in optional output arguments `flux_up_Jac` and `flux_up_Jac` (the latter only when `ty_optical_props_2str` are provided). Jacobians are not available if `use_2stream` is `.TRUE.`  
 
