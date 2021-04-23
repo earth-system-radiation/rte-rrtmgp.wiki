@@ -1,1 +1,0 @@
-Modules and compiler flags  are available in the file describing [continuous integration](https://github.com/RobertPincus/rte-rrtmgp/blob/master/azure-pipelines.yml) running on Piz Daint.
