@@ -36,6 +36,6 @@ RTE (Radiative Transfer for Energetics)
 RRTMGP (RRTM for GCM Applications - Parallel) 
 * [Gas concentrations](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) 
 * [Gas optics](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics) 
-* [Current status](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP-status-and-validation)
+* [Planck source functions](https://github.com/earth-system-radiation/rte-rrtmgp/wiki/RTE:-source-functions)
 
 [Migrating from RRTMG](https://github.com/RobertPincus/rte-rrtmgp/wiki/Migrating-from-RRTMG)
