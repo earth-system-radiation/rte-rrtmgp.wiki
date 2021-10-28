@@ -73,10 +73,13 @@ Longwave flux can be estimated from intensity calculations made at one or more a
 
 ```fortran
     real(wp), dimension(ncol, ngpt) :: lw_Ds
+
     ! Compute the optical properties of the clear atmosphere in atmos
     call stop_on_err(k_dist%gas_optics(..., atmos) 
+
     ! Compute the spectrally dependent optimal angle 
     call stop_on_err(k_dist%compute_optimal_angles(atmos, lw_Ds))
+
     ! Use the optimal angle in flux calculations 
     call stop_on_err(rte_lw(atmos, ..., lw_Ds=lw_Ds))
 ```
