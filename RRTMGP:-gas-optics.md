@@ -71,7 +71,7 @@ RRTMGP does not read the netCDF files directly (we expect the code to be used in
 
 Longwave flux can be estimated from intensity calculations made at one or more angles; using more than one angle increases accuracy at the expense of more computation. RRTMGP gas optics can provide an empirical estimate, based on the atmospheric opacity, of the single spectrally-dependent angle at which to make such calculations to minimize error.  For example:
 
-```
+```fortran
     real(wp), dimension(ncol, ngpt) :: lw_Ds
     ! Compute the optical properties of the clear atmosphere in atmos
     call stop_on_err(k_dist%gas_optics(..., atmos) 
