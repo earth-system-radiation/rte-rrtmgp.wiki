@@ -78,7 +78,7 @@ Longwave flux can be estimated from intensity calculations made at one or more a
     ! Compute the spectrally dependent optimal angle 
     call stop_on_err(k_dist%compute_optimal_angles(atmos, lw_Ds))
     ! Use the optimal angle in flux calculations 
-    call stop_on_err(rte_lw(atmos, lw_Ds=lw_Ds))
+    call stop_on_err(rte_lw(atmos, ..., lw_Ds=lw_Ds))
 ```
 
 ### Modifying the solar source function
