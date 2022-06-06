@@ -11,7 +11,7 @@ and boundary conditions.
 [_source functions_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions) of the gaseous atmosphere given the distribution of temperature, pressure, and 
 [_gas concentrations_](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations) within the atmosphere. 
 
-**RTE+RRTMGP** is a collaboration between the University of Colorado and Atmospheric and Environmental Research, Inc. with support from a growing community. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or [open an issue](https://github.com/RobertPincus/rte-rrtmgp/issues) on this Github site. 
+**RTE+RRTMGP** is a collaboration between Columbia University and Atmospheric and Environmental Research, Inc. with support from a growing community. Please contact Robert Pincus and Eli Mlawer at [rrtmgp@aer.com](mailto:rrtmgp@aer.com) or [open an issue](https://github.com/RobertPincus/rte-rrtmgp/issues) on this Github site. 
 
 In the Fortran 2003 interface documented here each of the italicized phrases above corresponds to a class which bundles some combination of code and data.
 
