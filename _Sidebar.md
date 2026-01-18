@@ -8,8 +8,5 @@
 * [RTE: Solvers](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-Solvers)
 
 # RRTMGP 
-* [RRTMGP: Specifying gas concentrations](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-concentrations)
-* [RRTMGP: Source functions](https://github.com/RobertPincus/rte-rrtmgp/wiki/RTE:-source-functions)
-* [RRTMGP: Gas optics](https://github.com/RobertPincus/rte-rrtmgp/wiki/RRTMGP:-gas-optics)
 * [Migrating from RRTMG](https://github.com/RobertPincus/rte-rrtmgp/wiki/Migrating-from-RRTMG)
 
