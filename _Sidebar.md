@@ -1,6 +1,5 @@
 # Understanding RTE+RRTMGP
 * [Overview](https://github.com/RobertPincus/rte-rrtmgp/wiki)
-* [Conventions](https://github.com/RobertPincus/rte-rrtmgp/wiki/Conventions)
 * [Workflow](https://github.com/RobertPincus/rte-rrtmgp/wiki/Workflow)
 
 # Radiative Transfer for Energetics 
